@@ -129,12 +129,12 @@
             key-positions = <16 15>;
         };
 
-        LAYER_arrownav {
+        LAYER_function {
             bindings = <&tog 2>;
             key-positions = <16 15 14>;
         };
 
-        LAYER_function {
+        LAYER_arrownav {
             bindings = <&tog 3>;
             key-positions = <16 15 14 13>;
         };
@@ -364,7 +364,7 @@ END:      Shortcuts Chords
 &kp ESCAPE  &kp Q  &kp W  &kp E       &kp R      &kp T          &kp Y         &kp U            &kp I         &kp O           &kp P          &kp BACKSPACE
 &kp LSHFT   &kp A  &kp S  &kp D       &kp F      &kp G          &kp H         &kp J            &kp K         &hm LEFT_ALT L  &hm LGUI SEMI  &kp SQT
 &kp LCTRL   &kp Z  &kp X  &kp C       &kp V      &kp B          &kp N         &kp M            &kp COMMA     &kp DOT         &kp FSLH       &kp RSHFT
-                          &lt 3 LGUI  &lt 2 TAB  &lt 1 SPACE    &lt 1 RETURN  &lt 2 BACKSPACE  &lt 3 DELETE
+                          &kp LGUI    &lt 2 TAB  &lt 1 SPACE    &lt 1 RETURN  &lt 2 BACKSPACE  &kp DELETE
             >;
         };
 
@@ -385,6 +385,16 @@ END:      Shortcuts Chords
             >;
         };
 
+        Function {
+            display-name = "Function";
+            bindings = <
+&to 0   &kp F1        &kp F2        &kp F3        &kp F4      &kp F5            &kp F12  &kp F7  &kp F8  &kp F9  &kp F10      &trans
+&trans  &kp F11       &kp F12       &trans        &trans      &studio_unlock    &kp F11  &kp F4  &kp F5  &kp F6  &trans       &trans
+&trans  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_CLR  &bt BT_CLR_ALL    &kp F10  &kp F1  &kp F2  &kp F3  &bootloader  &trans
+                                    &trans        &trans      &trans            &trans   &trans  &trans
+            >;
+        };
+
         ArrowNav {
             bindings = <
 &to 0   &trans  &trans  &trans  &trans  &trans    &kp PAGE_UP    &kp HOME           &kp UP_ARROW  &kp END      &kp INSERT           &trans
@@ -394,16 +404,6 @@ END:      Shortcuts Chords
             >;
 
             label = "ArrowNav";
-        };
-
-        Function {
-            display-name = "Function";
-            bindings = <
-&to 0   &kp F1        &kp F2        &kp F3        &kp F4      &kp F5            &kp F12  &kp F7  &kp F8  &kp F9  &kp F10      &trans
-&trans  &kp F11       &kp F12       &trans        &trans      &studio_unlock    &kp F11  &kp F4  &kp F5  &kp F6  &trans       &trans
-&trans  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_CLR  &bt BT_CLR_ALL    &kp F10  &kp F1  &kp F2  &kp F3  &bootloader  &trans
-                                    &trans        &trans      &trans            &trans   &trans  &trans
-            >;
         };
 
         /*
