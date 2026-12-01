@@ -37,12 +37,12 @@ layers:
   - .
   - /
   - RSHFT
-  - {t: LGUI, h: Function}
-  - {t: TAB, h: ArrowNav}
+  - LGUI
+  - {t: TAB, h: Function}
   - {t: SPACE, h: Numpad}
   - {t: RETURN, h: Numpad}
-  - {t: BACKSPACE, h: ArrowNav}
-  - {t: DELETE, h: Function}
+  - {t: BACKSPACE, h: Function}
+  - DELETE
   Numpad:
   - {t: Base, h: toggle}
   - INSERT
@@ -86,6 +86,49 @@ layers:
   - {t: ▽, type: trans}
   - '0'
   - .
+  Function:
+  - {t: Base, h: toggle}
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F12
+  - F7
+  - F8
+  - F9
+  - F10
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F11
+  - F12
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&studio_unlock'
+  - F11
+  - F4
+  - F5
+  - F6
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - BT CLR
+  - BT CLR ALL
+  - F10
+  - F1
+  - F2
+  - F3
+  - '&bootloader'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   ArrowNav:
   - {t: Base, h: toggle}
   - {t: ▽, type: trans}
@@ -124,49 +167,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  Function:
-  - {t: Base, h: toggle}
-  - F1
-  - F2
-  - F3
-  - F4
-  - F5
-  - F12
-  - F7
-  - F8
-  - F9
-  - F10
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - F11
-  - F12
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&studio_unlock'
-  - F11
-  - F4
-  - F5
-  - F6
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: BT, h: '0'}
-  - {t: BT, h: '1'}
-  - {t: BT, h: '2'}
-  - BT CLR
-  - BT CLR ALL
-  - F10
-  - F1
-  - F2
-  - F3
-  - '&bootloader'
-  - {t: ▽, type: trans}
-  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -176,9 +176,9 @@ combos:
 - p: [16, 15]
   k: {t: Numpad, h: toggle}
 - p: [16, 15, 14]
-  k: {t: ArrowNav, h: toggle}
-- p: [16, 15, 14, 13]
   k: {t: Function, h: toggle}
+- p: [16, 15, 14, 13]
+  k: {t: ArrowNav, h: toggle}
 - p: [7, 8]
   k: '='
 - p: [19, 20]
