@@ -38,10 +38,10 @@ layers:
   - /
   - RSHFT
   - LGUI
-  - {t: TAB, h: Function}
+  - {t: TAB, h: Symbols}
   - {t: SPACE, h: Numpad}
   - {t: RETURN, h: Numpad}
-  - {t: BACKSPACE, h: Function}
+  - {t: BACKSPACE, h: Symbols}
   - DELETE
   Numpad:
   - {t: Base, h: toggle}
@@ -86,6 +86,49 @@ layers:
   - {t: ▽, type: trans}
   - '0'
   - .
+  Symbols:
+  - {t: Base, h: toggle}
+  - <
+  - '>'
+  - '['
+  - ']'
+  - '='
+  - ^
+  - '&'
+  - '*'
+  - (
+  - )
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '{'
+  - '}'
+  - '-'
+  - _
+  - '"'
+  - '~'
+  - $
+  - '%'
+  - ^
+  - +
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '|'
+  - \
+  - ':'
+  - ;
+  - '`'
+  - ''
+  - '!'
+  - '@'
+  - '#'
+  - '?'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Function:
   - {t: Base, h: toggle}
   - F1
@@ -125,50 +168,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  ArrowNav:
-  - {t: Base, h: toggle}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - PAGE UP
-  - HOME
-  - UP ARROW
-  - END
-  - INSERT
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - PAGE DOWN
-  - LEFT
-  - DOWN
-  - RIGHT
-  - Alt+PRINTSCREEN
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - CAPS
-  - Ctl+BACKSPACE
-  - '&macro_HL'
-  - Ctl+DEL
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -176,9 +176,9 @@ combos:
 - p: [16, 15]
   k: {t: Numpad, h: toggle}
 - p: [16, 15, 14]
-  k: {t: Function, h: toggle}
+  k: {t: Symbols, h: toggle}
 - p: [16, 15, 14, 13]
-  k: {t: ArrowNav, h: toggle}
+  k: {t: Function, h: toggle}
 - p: [7, 8]
   k: '='
 - p: [19, 20]
